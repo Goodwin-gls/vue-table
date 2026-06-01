@@ -17,7 +17,7 @@ onMounted(() => {
 </script>
 
 <template>
-  <ElAside :class="$style.leftPanel">
+  <div :class="$style.leftPanel">
     <div :class="$style.panelHeader">
       <h2>Структура рабочего процесса</h2>
       <ElButton type="primary" @click="handleCreateStep">
@@ -36,7 +36,7 @@ onMounted(() => {
       <WorkflowTable v-if="!store.loading" />
       <p v-else>Загрузка...</p>
     </div>
-  </ElAside>
+  </div>
 </template>
 
 <style module lang="scss">
